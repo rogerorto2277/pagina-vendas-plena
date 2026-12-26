@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Plena · Diário da Menopausa, por Dra. Patrícia Miranda</title>
+<meta name="description" content="Plena: diário da menopausa para o celular. Registre sintomas em 2 minutos por dia e leve um relatório pronto para a consulta. Seus dados ficam só no seu aparelho.">
+<meta property="og:title" content="Plena · Diário da Menopausa">
+<meta property="og:description" content="Registre seus sintomas todo dia e leve um relatório pronto para a consulta. Só no seu celular.">
+<meta property="og:image" content="img/capa.jpg">
+<style>
+:root{--v:#0c1424;--v2:#152238;--v3:#080e1a;--o:#d9b96c;--t:#f8f5ee;--m:#aab3c5}
+*{box-sizing:border-box;margin:0}
+body{font-family:Inter,system-ui,Segoe UI,Arial,sans-serif;background:var(--v);color:var(--t);line-height:1.55}
+.w{max-width:980px;margin:auto;padding:0 20px}
+h1,h2,h3{font-family:Georgia,serif;line-height:1.15}
+.ouro{color:var(--o)}
+.btn{display:inline-block;background:var(--o);color:var(--v);font-weight:800;padding:16px 30px;border-radius:40px;text-decoration:none;font-size:1.05rem;box-shadow:0 8px 24px rgba(0,0,0,.35)}
+.btn:hover{filter:brightness(1.07)}
+section.w{padding:52px 20px}
+.hero{display:grid;gap:28px;align-items:center;padding:44px 0 36px}
+@media(min-width:800px){.hero{grid-template-columns:1.1fr .9fr}}
+.sel{display:inline-block;border:1px solid var(--o);color:var(--o);border-radius:30px;padding:4px 14px;font-size:.78rem;letter-spacing:.08em;text-transform:uppercase;margin-bottom:14px}
+.hero h1{font-size:clamp(2.6rem,9vw,4.6rem);margin-bottom:12px}
+.hero p{color:var(--m);font-size:1.12rem;margin-bottom:22px}
+.hero img{width:100%;border-radius:22px;box-shadow:0 20px 50px rgba(0,0,0,.5)}
+.faixa{background:var(--v2);padding:22px 0}
+.nums{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;text-align:center}
+@media(min-width:700px){.nums{grid-template-columns:repeat(4,1fr)}}
+.nums b{display:block;font:700 1.9rem Georgia,serif;color:var(--o)}
+.nums span{font-size:.85rem;color:var(--m)}
+h2{font-size:clamp(1.5rem,4vw,2.1rem);margin-bottom:22px;text-align:center}
+.lead{text-align:center;color:var(--m);max-width:640px;margin:-8px auto 26px}
+.grid{display:grid;gap:14px}
+@media(min-width:700px){.grid{grid-template-columns:repeat(2,1fr)}.g3{grid-template-columns:repeat(3,1fr)}}
+.c{background:var(--v2);border:1px solid rgba(217,185,108,.28);border-radius:16px;padding:18px 20px}
+.c b{color:var(--o)}
+.c p{color:var(--m);font-size:.95rem;margin-top:4px}
+.dor{font:italic 1.25rem/1.5 Georgia,serif;max-width:720px;margin:auto;text-align:center}
+.dor p{margin-bottom:14px}
+.telas{display:grid;gap:22px;justify-items:center}
+@media(min-width:800px){.telas{grid-template-columns:repeat(3,1fr);align-items:start}}
+.tel{width:100%;max-width:300px;background:#05090f;border-radius:34px;padding:8px;box-shadow:0 22px 50px rgba(0,0,0,.5)}
+.tel img{display:block;width:100%;border-radius:27px}
+.tel+p{text-align:center;color:var(--m);font-size:.9rem;margin-top:12px;max-width:300px}
+.pas{counter-reset:p;display:grid;gap:12px;max-width:640px;margin:auto}
+.pas div{counter-increment:p;background:var(--v2);border-radius:14px;padding:14px 18px 14px 58px;position:relative;color:var(--m)}
+.pas div:before{content:counter(p);position:absolute;left:16px;top:50%;transform:translateY(-50%);width:30px;height:30px;border-radius:50%;background:var(--o);color:var(--v);font-weight:800;display:grid;place-items:center}
+.pas b{color:var(--t)}
+.dra{display:grid;gap:20px;align-items:center;background:var(--v2);border-radius:20px;padding:24px}
+@media(min-width:700px){.dra{grid-template-columns:150px 1fr}}
+.dra img{width:150px;height:150px;border-radius:50%;object-fit:cover;object-position:50% 30%;border:3px solid var(--o)}
+.oferta{background:linear-gradient(160deg,#1a2a45,#0a111f);border:2px solid var(--o);border-radius:24px;padding:34px 22px;text-align:center;max-width:560px;margin:auto}
+.preco{font:700 2.8rem Georgia,serif;color:var(--o);margin:10px 0}
+.oferta ul{padding:0}
+.oferta li{list-style:none;margin:6px 0;color:var(--m)}
+.oferta li:before{content:"✓ ";color:var(--o)}
+details{background:var(--v2);border-radius:12px;padding:14px 18px;margin-bottom:10px;max-width:760px;margin-left:auto;margin-right:auto}
+summary{cursor:pointer;font-weight:700}
+details p{color:var(--m);margin-top:8px}
+footer{padding:30px 0 50px;font-size:.8rem;color:var(--m);text-align:center}
+.fix{position:fixed;left:0;right:0;bottom:0;background:rgba(8,14,26,.96);padding:10px;text-align:center;display:none;z-index:9}
+@media(max-width:700px){.fix{display:block}body{padding-bottom:70px}}
+</style>
+</head>
+<body>
+
+<header class="w hero">
+  <div>
+    <span class="sel">Diário da menopausa · App para o celular</span>
+    <h1>Plena<span class="ouro">.</span></h1>
+    <p>Registre seus sintomas em 2 minutos por dia e chegue à consulta com um relatório pronto, em vez de tentar lembrar como foi o mês. Seus dados ficam só no seu aparelho.</p>
+    <a class="btn" href="#oferta">Quero o Plena</a>
+  </div>
+  <img src="img/capa.jpg" alt="Plena, diário da menopausa: app para o celular">
+</header>
+
+<div class="faixa"><div class="w nums">
+  <div><b>2 min</b><span>por dia</span></div>
+  <div><b>15</b><span>sintomas acompanhados</span></div>
+  <div><b>PDF</b><span>relatório para a consulta</span></div>
+  <div><b>100%</b><span>privado, só no seu celular</span></div>
+</div></div>
+
+<section class="w">
+  <div class="dor">
+    <p>“E como você tem passado?”</p>
+    <p>Na consulta, é difícil lembrar das noites mal dormidas, das ondas de calor e de quando a irritação começou. O Plena guarda tudo isso por você.</p>
+  </div>
+</section>
+
+<section class="w">
+  <h2>O que você vai encontrar no Plena</h2>
+  <div class="grid">
+    <div class="c"><b>Registro diário simples</b><p>Toque na intensidade de cada sintoma. Nos dias tranquilos, um botão registra “dia sem sintomas”.</p></div>
+    <div class="c"><b>15 sintomas</b><p>Ondas de calor, suores noturnos, sono, humor, ansiedade, memória, cansaço, dores, libido, conforto íntimo, bexiga e mais.</p></div>
+    <div class="c"><b>Sinais do dia</b><p>Número de ondas de calor, horas de sono e menstruação, em números fáceis de somar.</p></div>
+    <div class="c"><b>Histórico de 30 dias</b><p>Calendário colorido e resumo do mês para enxergar padrões ao longo do tempo.</p></div>
+    <div class="c"><b>Seus tratamentos</b><p>Anote o que você usa e desde quando, e acompanhe o que mudou depois.</p></div>
+    <div class="c"><b>Medidas e proteína</b><p>Peso, altura, IMC, circunferência abdominal e um registro rápido da proteína do dia.</p></div>
+    <div class="c"><b>Relatório para a consulta</b><p>Gere em PDF, copie o texto ou envie pelo WhatsApp para a sua médica.</p></div>
+    <div class="c"><b>Cópia de segurança</b><p>Salve seus dados em um arquivo e restaure se trocar de celular.</p></div>
+  </div>
+</section>
+
+<section class="w">
+  <h2>Veja por dentro</h2>
+  <p class="lead">Telas de exemplo do aplicativo, com dados ilustrativos.</p>
+  <div class="telas">
+    <div><div class="tel"><img src="img/tela-hoje.png" alt="Tela Hoje do Plena" loading="lazy"></div><p>Registro do dia: humor e intensidade de cada sintoma.</p></div>
+    <div><div class="tel"><img src="img/tela-historico.png" alt="Tela Histórico do Plena" loading="lazy"></div><p>Histórico: resumo do mês e calendário colorido.</p></div>
+    <div><div class="tel"><img src="img/tela-relatorio.png" alt="Relatório do Plena" loading="lazy"></div><p>Relatório pronto para levar à consulta.</p></div>
+  </div>
+</section>
+
+<section class="w">
+  <h2>Como funciona</h2>
+  <div class="pas">
+    <div><b>Compre e receba o acesso</b> por e-mail, com o link e o seu código.</div>
+    <div><b>Ative no celular</b> com o seu e-mail e o código.</div>
+    <div><b>Instale na tela inicial</b>, no iPhone ou no Android, sem loja de aplicativos.</div>
+    <div><b>Registre 2 minutos por dia</b> e gere o relatório quando tiver consulta.</div>
+  </div>
+</section>
+
+<section class="w">
+  <h2>Por que o Plena é diferente</h2>
+  <div class="grid g3">
+    <div class="c"><b>Feito por uma médica</b><p>Os sintomas e o relatório seguem o que importa na consulta.</p></div>
+    <div class="c"><b>Privacidade de verdade</b><p>Os registros ficam só no seu aparelho. Ninguém tem acesso, nem a Dra. Patrícia.</p></div>
+    <div class="c"><b>Simples e sem anúncios</b><p>Botões grandes, linguagem clara e funciona sem internet depois de instalado.</p></div>
+  </div>
+</section>
+
+<section class="w">
+  <h2>Para quem é</h2>
+  <div class="grid">
+    <div class="c"><p>Mulheres na perimenopausa, na menopausa ou no pós-menopausa que querem entender melhor o próprio corpo.</p></div>
+    <div class="c"><p>Quem tem consulta marcada e quer chegar preparada, ou está começando um acompanhamento e quer registrar o que muda.</p></div>
+  </div>
+</section>
+
+<section class="w">
+  <div class="dra">
+    <img src="img/dra.jpg" alt="Dra. Patrícia Miranda">
+    <div>
+      <h2 style="text-align:left;margin-bottom:8px">Dra. Patrícia Miranda</h2>
+      <p style="color:var(--m)">Médica, CRM-BA 13640, com atuação em Medicina de Longevidade e Saúde da Mulher. O Plena nasceu da rotina de consultório: quem mostra o que sentiu, em vez de só lembrar, aproveita muito mais a consulta.</p>
+    </div>
+  </div>
+</section>
+
+<section class="w" id="oferta">
+  <div class="oferta">
+    <h2 style="margin-bottom:6px">Plena · Diário da Menopausa</h2>
+    <p style="color:var(--m)">Aplicativo para o celular · acesso imediato</p>
+    <div class="preco">R$ 47,90</div>
+    <p style="color:var(--o);font-weight:700;margin-bottom:10px">Pagamento único · sem mensalidade, sem assinatura</p>
+    <ul>
+      <li>12 meses de acesso, sem cobrança recorrente</li>
+      <li>Diário com 15 sintomas e histórico de 30 dias</li>
+      <li>Relatório em PDF e envio por WhatsApp</li>
+      <li>Tratamentos, medidas e proteína do dia</li>
+      <li>Funciona no iPhone e no Android (1 aparelho por compra)</li>
+      <li>Garantia de 7 dias, conforme a Hotmart</li>
+    </ul>
+    <p style="margin:18px 0"><a class="btn" href="#oferta" id="comprar">Comprar agora</a></p>
+    <p style="font-size:.8rem;color:var(--m)">Pagamento seguro pela Hotmart.</p>
+  </div>
+</section>
+
+<section class="w">
+  <h2>Perguntas rápidas</h2>
+  <details><summary>O Plena faz diagnóstico ou indica tratamento?</summary><p>Não. É um diário de acompanhamento pessoal. Ele ajuda você e a sua médica a conversarem com mais clareza, mas não diagnostica, não prescreve e não substitui a consulta.</p></details>
+  <details><summary>Meus dados ficam seguros?</summary><p>Os registros ficam somente no seu aparelho e não são enviados para a Dra. Patrícia nem para a internet. Recomendamos fazer a cópia de segurança de vez em quando.</p></details>
+  <details><summary>Funciona no iPhone e no Android?</summary><p>Sim. Você instala pelo navegador, na tela inicial, e o app abre como qualquer outro aplicativo.</p></details>
+  <details><summary>Preciso ter conhecimento de tecnologia?</summary><p>Não. Se você usa WhatsApp, consegue usar o Plena.</p></details>
+  <details><summary>Se eu trocar de celular, perco tudo?</summary><p>Não, desde que tenha feito a cópia de segurança. Basta salvar o arquivo e restaurar no novo aparelho.</p></details>
+  <details><summary>Tem mensalidade ou cobrança recorrente?</summary><p>Não. O pagamento é único, sem assinatura e sem cobrança automática todo mês.</p></details>
+  <details><summary>Por quanto tempo terei acesso e em quantos aparelhos?</summary><p>O acesso dura 12 meses a partir da compra. Ao fim do período, renovar é opcional e nunca há cobrança automática. O acesso é pessoal e vale para 1 aparelho. Se trocar de celular, use a cópia de segurança para levar seus dados.</p></details>
+</section>
+
+<footer class="w">
+  <p>Conteúdo educativo e informativo. O Plena é uma ferramenta de acompanhamento pessoal e não substitui avaliação, diagnóstico ou tratamento médico, nem promete cura ou resultados garantidos. Converse sempre com a sua médica antes de iniciar ou mudar qualquer tratamento.</p>
+  <p style="margin-top:8px">Dra. Patrícia Miranda · CRM-BA 13640</p>
+</footer>
+
+<div class="fix"><a class="btn" href="#oferta" style="padding:12px 26px">Quero o Plena</a></div>
+</body>
+</html>
