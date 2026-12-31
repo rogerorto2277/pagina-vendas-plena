@@ -18,8 +18,8 @@
   function banner(){
     var d = document.createElement('div');
     d.setAttribute('role','dialog');
-    d.style.cssText='position:fixed;left:10px;right:10px;bottom:'+(window.innerWidth<700?'66px':'12px')+';z-index:9999;background:#152238;color:#f8f5ee;border:1px solid #d9b96c;border-radius:12px;padding:10px 12px;font:13px/1.4 system-ui,Arial,sans-serif;max-width:560px;margin:auto;box-shadow:0 8px 30px rgba(0,0,0,.4)';
-    d.innerHTML='Usamos cookies de publicidade para medir anúncios. <a href="privacidade.html" style="color:#d9b96c">Privacidade</a><div style="margin-top:8px;display:flex;gap:8px"><button id="ck-ok" style="background:#d9b96c;color:#0c1424;border:0;border-radius:8px;padding:6px 16px;font-weight:700;cursor:pointer">Aceitar</button><button id="ck-no" style="background:transparent;color:#f4f1e8;border:1px solid #b9c7c0;border-radius:8px;padding:6px 16px;cursor:pointer">Recusar</button></div>';
+    d.style.cssText='position:fixed;left:10px;right:10px;bottom:'+(window.innerWidth<700?'66px':'12px')+';z-index:9999;background:#152238;color:#f8f5ee;border:1px solid #d9b96c;border-radius:12px;padding:8px 12px;font:13px/1.3 system-ui,Arial,sans-serif;max-width:520px;margin:auto;display:flex;align-items:center;gap:10px;flex-wrap:wrap;justify-content:center;box-shadow:0 8px 30px rgba(0,0,0,.4)';
+    d.innerHTML='<span>Usamos cookies para medir anúncios. <a href="privacidade.html" style="color:#d9b96c">Saiba mais</a></span><span style="display:flex;gap:6px"><button id="ck-ok" style="background:#d9b96c;color:#0c1424;border:0;border-radius:8px;padding:6px 16px;font-weight:700;cursor:pointer">Aceitar</button><button id="ck-no" style="background:transparent;color:#f4f1e8;border:1px solid #b9c7c0;border-radius:8px;padding:6px 12px;cursor:pointer">Recusar</button></span>';
     document.body.appendChild(d);
     d.querySelector('#ck-ok').onclick=function(){localStorage.setItem(KEY,'1');d.remove();loadPixel();};
     d.querySelector('#ck-no').onclick=function(){localStorage.setItem(KEY,'0');d.remove();};
