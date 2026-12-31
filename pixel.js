@@ -11,7 +11,7 @@
     fbq('track', 'PageView');
     fbq('track', 'ViewContent', {content_name:'Plena', value:47.90, currency:'BRL'});
     document.querySelectorAll(BUY).forEach(function(a){
-      a.addEventListener('click', function(){ fbq('track','InitiateCheckout',{content_name:'Plena'}); });
+      a.addEventListener('click', function(){ fbq('trackCustom','ClicouComprar',{content_name:'Plena'}); });
     });
   }
 
